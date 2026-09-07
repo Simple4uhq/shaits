@@ -53,7 +53,7 @@ Automated re-testing on every release. Alerts on regressions. Custom compliance 
 
 ## Public Registry
 
-Verified agents land on the public registry at **[simple4uhq.com/registry](https://simple4uhq.com/registry)** with their audit reports, scores, and badges.
+Verified agents land on the public registry at **[simple4u.io/registry](https://simple4u.io/registry)** with their audit reports, scores, and badges.
 
 First certifications: Q2 2026. Simple4u self-audits go first — for honesty.
 
@@ -73,7 +73,7 @@ Honest infrastructure for an industry that desperately needs it.
 
 ## Maintained by
 
-SHAITS is maintained by [**Simple4u**](https://simple4uhq.com), a New York company building AI employees for agencies and digital-native SMBs.
+SHAITS is maintained by [**Simple4u**](https://simple4u.io), a New York engineering firm that puts AI offices into hospitality and wellness businesses.
 
 Simple4u products are evaluated against SHAITS like any other agent. Self-audits published first. Community can challenge any certification.
 
